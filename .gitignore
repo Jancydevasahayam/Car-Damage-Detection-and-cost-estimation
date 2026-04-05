@@ -1,0 +1,17 @@
+# Ignore zip files
+*.zip
+
+# Ignore datasets
+dataset/
+parts_dataset/
+
+# Ignore virtual env
+.venv/
+
+# Ignore outputs
+outputs/
+*.pdf
+
+# Ignore models
+*.keras
+*.h5

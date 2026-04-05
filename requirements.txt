@@ -1,0 +1,9 @@
+numpy<2
+tensorflow
+flask
+opencv-python
+scikit-learn
+pillow
+matplotlib
+joblib
+reportlab
